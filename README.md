@@ -2,10 +2,12 @@
 
 [![Python](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11-blue.svg)](https://www.python.org/)
 [![Packaging](https://img.shields.io/badge/packaging-PEP%20621%20%7C%20uv-green.svg)](https://github.com/astral-sh/uv)
-[![Documentation Status](https://readthedocs.org/projects/deepnec-20/badge/?version=latest)](https://deepnec-20.readthedocs.io/en/latest/?badge=latest)
+[![Documentation](https://img.shields.io/badge/docs-kaabil.net%2Fdeepnec--2.0-blue.svg)](https://kaabil.net/deepnec-2.0/help?tab=package)
 [![License](https://img.shields.io/badge/License-GPL_v3-blue.svg)](LICENSE)
 
 **DeepNEC 2.0** is an alignment-free hierarchical framework for **nitrogen-metabolism enzyme classification** and **EC assignment**. The merged ontology produces 21 terminal labels from 26 current EC annotations.
+
+Complete standalone CLI, downstream utility, deployment manifest, and Python API documentation is available directly on the DeepNEC 2.0 website at [https://kaabil.net/deepnec-2.0/help?tab=package](https://kaabil.net/deepnec-2.0/help?tab=package).
 
 ---
 
