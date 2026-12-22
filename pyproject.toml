@@ -39,8 +39,8 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://kaabil.net/deepnec-2.0/"
-Repository = "https://github.com/navduhan/deepnec-2.0"
-Issues = "https://github.com/navduhan/deepnec-2.0/issues"
+Repository = "https://github.com/usubioinfo/deepnec-2.0"
+Issues = "https://github.com/usubioinfo/deepnec-2.0/issues"
 
 [project.scripts]
 deepnec = "deepNEC.__main__:main"

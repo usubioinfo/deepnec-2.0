@@ -51,7 +51,7 @@ Complete standalone CLI, downstream utility, deployment manifest, and Python API
 
 ```bash
 # Clone repository
-git clone https://github.com/navduhan/deepnec-2.0.git
+git clone https://github.com/usubioinfo/deepnec-2.0.git
 cd deepnec-2.0
 
 # Create virtual environment & install package in editable mode

@@ -19,7 +19,7 @@ Option A: Installation via uv (Recommended)
 .. code-block:: bash
 
    # 1. Clone the deepNEC 2.0 repository
-   git clone https://github.com/navduhan/deepnec-2.0.git
+   git clone https://github.com/usubioinfo/deepnec-2.0.git
    cd deepnec-2.0/tool/deepnec-2.0
 
    # 2. Create virtual environment and install in editable mode
